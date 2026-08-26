@@ -1,0 +1,16 @@
+{
+  "normalizacion": {
+    "Cimentacion   Finalizada": "Cimentacion Finalizada",
+    "Cable Conductor   Tendido": "Cable Conductor Tendido",
+    "En Tendido Cable   Conductor": "En Tendido Cable Conductor"
+  },
+  "modelos": {
+    "Sin intervenir": "01_sin_intervenir.glb",
+    "En cimentacion": "02_en_cimentacion.glb",
+    "Cimentacion Finalizada": "03_cimentacion_finalizada.glb",
+    "En montaje": "04_en_montaje.glb",
+    "Montaje Finalizado": "05_montaje_finalizado.glb",
+    "En Tendido Cable Conductor": "06_en_tendido_cable_conductor.glb",
+    "Cable Conductor Tendido": "07_cable_conductor_tendido.glb"
+  }
+}
